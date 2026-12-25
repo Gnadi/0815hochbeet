@@ -126,3 +126,13 @@ Mischkultur- und Anbaudaten nach Gertrud Franck („Mischkulturen im
 Gemüsegarten"), Bioland-Anbaurichtlinien, DGG und weiteren deutschsprachigen
 gartenbaulichen Veröffentlichungen. Angaben sind Richtwerte für Mitteleuropa
 (Zone 6–8).
+
+## Lizenz
+
+Copyright (C) 2026 Johannes Gnadlinger
+
+Der Hochbeet-Planer ist freie Software unter der GNU Affero General Public License, Version 3
+oder (nach Wahl) jeder späteren Version (`AGPL-3.0-or-later`), siehe
+[LICENSE](LICENSE). Jede:r darf sie nutzen, untersuchen, ändern und weitergeben,
+auch geschäftlich. Wer eine geänderte Version weitergibt oder andere sie über ein
+Netzwerk nutzen lässt, muss ihnen deren Quellcode unter derselben Lizenz anbieten.
